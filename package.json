@@ -1,0 +1,32 @@
+{
+  "name": "eldoria",
+  "version": "1.0.0",
+  "description": "Interactive procedural fantasy world generator with detailed pixel art.",
+  "scripts": {
+    "test": "node tests/world.mjs && node tests/check.mjs",
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "offline": "vite build --mode offline --outDir bundle && node tests/offline.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nutellus/projectx.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/nutellus/projectx/issues"
+  },
+  "homepage": "https://github.com/nutellus/projectx#readme",
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Эльдория · Атлас миров</title>
+  </head>
+  <body>
+    <canvas id="map" aria-label="Карта мира"></canvas>
+    <main>
+      <header>
+        <button id="title" title="Создать новый мир">
+          <span id="crest"></span><strong>Эльдория</strong><i>⌄</i>
+        </button>
+      </header>
+      <nav></nav>
+      <button id="clock" title="Время и погода"></button>
+      <div id="tools">
+        <button id="minus" title="Отдалить">−</button
+        ><button id="compass" title="Обзор всего мира"></button
+        ><button id="plus" title="Приблизить">+</button>
+      </div>
+      <canvas id="mini" width="216" height="156" hidden></canvas>
+      <aside hidden></aside>
+      <div id="tip" hidden></div>
+      <output hidden></output>
+    </main>
+    <button id="show" hidden>Вернуть интерфейс</button>
+    <div id="loading">Открываем атлас…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
