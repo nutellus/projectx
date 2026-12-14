@@ -1,0 +1,2 @@
+f0331384cae30e538c41f8eadaae87db416344c3c700b3731a540cdc92896fd5  Glassgram-Windows-x64-Setup.exe
+b0ce8b6ef53547f9443ba508649ccb221c0c6a4a3484f09306cf423a41b4c217  Glassgram-source.zip
